@@ -1,0 +1,134 @@
+:root{
+    --gradient: linear-gradient(180deg,
+    rgba(45,112,125,0.73) 0%, #163e92 100%);
+    --dark: #001747;
+
+    --grey: #b1bacb;
+    --grey-border: rgba(210,210,210,0.75);
+    --grey-light: #eeeeee;
+    --blue: #2d70fd;
+    --green: #00d8a7;
+    --white: #ffffff;
+}
+
+body{
+    background: var(--gradient);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+}
+
+.todo{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    border-radius: 2rem;
+    background: var(--white);
+    padding: 3rem;
+    height: 50%;
+    width: 60%;
+    box-shadow: 0 1rem 3rem 1rem rgba(0,23,71,0.15);
+    max-width: 30rem;
+}
+
+h1{
+    text-transform: uppercase;
+    height: 3rem;
+    color: var(--dark);
+    text-align: center;
+}
+
+/* Input */
+.input{
+    position: relative;
+    width: 100%;
+}
+
+.input_field{
+    width: 100%;
+    border: 0.06rem solid #d2d2d2bf;
+    border-radius: 0.5rem;
+    padding: 1rem 5rem 1rem 1rem;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.btn{
+    color: var(--white);
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.3rem;
+    background-color: var(--blue);
+    border: none;
+
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Task list */
+ul{
+    padding: 0;
+    margin: 1rem 0;
+    overflow-y: auto;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem;
+    border-bottom: 1px solid var(--grey-border);
+}
+
+/* Completed task */
+.disabled{
+    text-decoration: line-through;
+    color: var(--grey);
+}
+
+/* Counter */
+.counter-container{
+    height: 2rem;
+    display: flex;
+    justify-content: space-between;
+    color: var(--grey);
+}
+
+.counter-container p{
+    align-self: center;
+}
+
+.counter-container button{
+    border: none;
+    background-color: transparent;
+    color: var(--green);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer{
+    display: flex;
+    gap: 1.8rem;
+    background-color: var(--white);
+    padding: 1.2rem;
+    border-radius: 0.5rem;
+}
+
+.made-by{
+    color: var(--grey);
+}
+
+.author{
+    color: var(--blue);
+    font-weight: bold;
+}
